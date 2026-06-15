@@ -1,0 +1,244 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+.header {
+  overflow: hidden;
+  background-color: #007EA7;
+  padding: 20px 10px;
+}
+
+.header a {
+  float: left;
+  color: black;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 25px;
+  border-radius: 4px;
+}
+
+.header a.logo {
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Rubik';
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.header a:hover {
+  background-color: #8fcfd6;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Rubik';
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.header a.projects {
+  background-color: #CCDBDC;
+  color: black;
+font-family: 'Rubik',;font-size: 35px;  font-weight:bold;
+  margin-right: 20px;
+  padding: 20px;
+}
+.header a.contact{
+  background-color: #CCDBDC;
+  color: black;
+font-family: 'Rubik';font-size: 35px; font-weight:bold;
+  margin-right: 20px;
+  padding: 20px;
+}
+.header a.about-me {
+  background-color: #CCDBDC;
+  color: black;
+font-family: 'Rubik';font-size: 35px; font-weight:bold;
+  margin-right: 20px;
+  padding: 20px;
+}
+
+
+.header-right {
+  float: right;
+}
+
+@media screen and (max-width: 500px) {
+  .header a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+  .header-right {
+    float: none;
+  }
+}
+.logo {
+  background-color: #CCDBDC;
+
+}
+.image {
+  height: 40%;
+  width: 40%;
+  float: right;
+  margin-top: -550px;
+  margin-right: 130px;
+}
+.text {
+  background-color: #D9D9D9;
+  width: 800px;
+  height: 500px;
+  padding: 10px; /* shorten top padding */
+  font-size: 30px;
+  text-align: center;
+  margin-left: 10px;
+  margin-right: auto;
+  white-space: nowrap;
+  border-radius: 25px;
+}
+.poster {
+  height: 40%;
+  width: 40%;
+  float: right;
+  margin-top: -1140px;
+  margin-right: -50px;
+}
+.text2 {
+  margin-top: 10px;
+  text-align: center;
+  background-color: #D9D9D9;
+  font-size: 30px;
+  border-radius: 25px;
+  width: 1800px;
+  height: 300px;
+  margin-left: 40px;
+}
+
+.title1 {
+  margin-top: -70px;
+  overflow: hidden;
+  background-color: #CCDBDC;
+  width: 600px;
+  height: 120px;
+  padding: 1px; /* shorter top padding */
+  margin: 20px;
+  font-size: 35px;
+  text-align: center;
+  margin-left: 100px;
+  margin-right: auto;
+  white-space: nowrap;
+  border-radius: 25px;
+}
+
+.title2 {
+  margin-top: -90px;
+  overflow: hidden;
+  background-color: #CCDBDC;
+  width: 600px;
+  height: 120px;
+  padding: 1px; /* shorter top padding */
+  margin: 20px;
+  font-size: 35px;
+  text-align: center;
+  margin-left: 700px;
+  margin-right: auto;
+  border-radius: 25px;
+}
+.wireframe{
+  margin-top: -90px;
+  background-color: #CCDBDC;
+  width: 900px;
+  height: 120px;
+  padding: 1px; /* shorter top padding */
+  margin: 20px;
+  text-align: center;
+  margin-left: 300px;
+  margin-right: auto;
+  border-radius: 25px;
+}
+
+.buzzfeed{
+  margin-top: 400px;
+  margin-left: 200px;
+}
+.title3{
+  margin-top: -70px;
+  overflow: hidden;
+  background-color: #CCDBDC;
+  width: 600px;
+  height: 120px;
+  padding: 1px; /* shorter top padding */
+  margin: 20px;
+  font-size: 35px;
+  text-align: center;
+  margin-left: 1050px;
+  margin-right: auto;
+  white-space: nowrap;
+  border-radius: 25px;
+  margin-top: -850px;
+}
+.text3{
+    background-color: #D9D9D9;
+    width: 900px;
+    height: 500px;
+    padding: 10px; /* shorten top padding */
+    font-size: 30px;
+    text-align: center;
+    margin-left: 900px;
+    margin-right: auto;
+    white-space: nowrap;
+    border-radius: 25px;
+  }
+.title4{
+  margin-top: 200px;
+  overflow: hidden;
+  background-color: #CCDBDC;
+  width: 600px;
+  height: 120px;
+  padding: 1px; /* shorter top padding */
+  margin: 20px;
+  font-size: 35px;
+  margin-left: 900px;
+  margin-right: auto;
+  border-radius: 25px;
+}
+.WhatTowatch{
+  margin-left: 500px;
+  margin-top: 100px;
+}
+.text4{
+  margin-top: 10px;
+    text-align: center;
+    background-color: #D9D9D9;
+    font-size: 30px;
+    border-radius: 25px;
+    width: 1800px;
+    height: 300px;
+    margin-left: 40px;
+}
+.title5{
+  overflow: hidden;
+  background-color: #CCDBDC;
+  width: 850px;
+  height: 120px;
+  padding: 1px; /* shorter top padding */
+  margin: 20px;
+  font-size: 35px;
+  text-align: center;
+  margin-left: 950px;
+  margin-right: auto;
+  white-space: nowrap;
+  border-radius: 25px;
+  margin-top: -800px;
+}
+.text5{
+  margin-top: 10px;
+    text-align: center;
+    background-color: #D9D9D9;
+    font-size: 30px;
+    border-radius: 25px;
+    width: 900px;
+    height: 600px;
+    margin-left: 900px;
+  }
+}

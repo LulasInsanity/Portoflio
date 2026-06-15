@@ -1,0 +1,119 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+.header {
+  overflow: hidden;
+  background-color: #007EA7;
+  padding: 20px 10px;
+}
+
+.header a {
+  float: left;
+  color: black;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 25px;
+  border-radius: 4px;
+}
+
+.header a.logo {
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Rubik';
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.header a:hover {
+  background-color: #8fcfd6;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Rubik';
+  margin-right: 20px;
+  padding: 20px;
+}
+
+.header a.projects {
+  background-color: #CCDBDC;
+  color: black;
+font-family: 'Rubik',;font-size: 35px;  font-weight:bold;
+  margin-right: 20px;
+  padding: 20px;
+}
+.header a.contact{
+  background-color: #CCDBDC;
+  color: black;
+font-family: 'Rubik';font-size: 35px; font-weight:bold;
+  margin-right: 20px;
+  padding: 20px;
+}
+.header a.about-me {
+  background-color: #CCDBDC;
+  color: black;
+font-family: 'Rubik';font-size: 35px; font-weight:bold;
+  margin-right: 20px;
+  padding: 20px;
+}
+
+
+.header-right {
+  float: right;
+}
+
+@media screen and (max-width: 500px) {
+  .header a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+  .header-right {
+    float: none;
+  }
+}
+.logo {
+  background-color: #CCDBDC;
+
+}
+.box1{
+  margin-top: 10px;
+  overflow: hidden;
+  background-color: #CCDBDC;
+  width: 655px;
+  height: 160px;
+  padding: 10px;
+  margin: 20px;
+  font-size: 35px;
+  text-align: center;
+  margin-left: 50px;
+  margin-right: auto;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-radius: 25px;
+} 
+.box2{
+  overflow: hidden;
+  background-color: #D9D9D9;
+  width: 655px;
+  height: 400px;
+  padding: 10px;
+  margin: 20px;
+  font-size: 25px;
+  margin-left: 50px;
+  margin-right: auto;
+  margin-top: 100px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  border-radius: 25px;
+  text-align: center;
+
+} 
+.image {
+  height: 40%;
+  width: 40%;
+  float: right;
+  margin-top: -750px;
+  margin-right: 130px;
+}
